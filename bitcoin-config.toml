@@ -1,0 +1,5 @@
+# Bitcoin payout configuration
+# Store your mining reward address here.
+# Do not include private keys or secrets in this file.
+
+payout_address = "3FgZRS9t8HspKhrrqD9wGtPRk5fN4zxX6L"

@@ -1,0 +1,11 @@
+/workspaces/Rust/target/debug/deps/jsonrpc-f36833b1e4ef6d08.d: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/client.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/error.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/mod.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/simple_http.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/minreq_http.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/simple_tcp.rs
+
+/workspaces/Rust/target/debug/deps/libjsonrpc-f36833b1e4ef6d08.rmeta: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/client.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/error.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/mod.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/simple_http.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/minreq_http.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/simple_tcp.rs
+
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/lib.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/client.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/error.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/mod.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/simple_http.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/http/minreq_http.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jsonrpc-0.18.0/src/simple_tcp.rs:

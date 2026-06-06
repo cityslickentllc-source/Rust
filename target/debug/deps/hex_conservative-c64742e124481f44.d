@@ -1,0 +1,10 @@
+/workspaces/Rust/target/debug/deps/hex_conservative-c64742e124481f44.d: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/buf_encoder.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/display.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/error.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/iter.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/parse.rs
+
+/workspaces/Rust/target/debug/deps/libhex_conservative-c64742e124481f44.rmeta: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/buf_encoder.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/display.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/error.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/iter.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/parse.rs
+
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/lib.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/buf_encoder.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/display.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/error.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/iter.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-0.3.2/src/parse.rs:

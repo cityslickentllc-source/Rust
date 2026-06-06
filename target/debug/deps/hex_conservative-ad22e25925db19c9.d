@@ -1,0 +1,11 @@
+/workspaces/Rust/target/debug/deps/hex_conservative-ad22e25925db19c9.d: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/buf_encoder.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/display.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/error.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/iter.rs
+
+/workspaces/Rust/target/debug/deps/libhex_conservative-ad22e25925db19c9.rlib: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/buf_encoder.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/display.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/error.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/iter.rs
+
+/workspaces/Rust/target/debug/deps/libhex_conservative-ad22e25925db19c9.rmeta: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/buf_encoder.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/display.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/error.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/iter.rs
+
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/lib.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/buf_encoder.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/display.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/error.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-conservative-1.2.0/src/iter.rs:

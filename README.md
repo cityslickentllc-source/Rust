@@ -40,6 +40,67 @@ cargo run
 ```
 This will create a new Rust project in a directory named my_project, build the project, and run the project's binary executable.
 
+## Local project setup
+This repository now contains a minimal Rust project at the root. To build and run it locally, use:
+```bash
+cd /workspaces/Rust
+cargo build
+cargo run
+```
+
+To validate the Bitcoin payout configuration using Python 3, run:
+```bash
+cd /workspaces/Rust
+python3 run_config.py
+```
+
+You can also run the helper script if your shell environment supports it:
+```bash
+sh run.sh
+```
+
+For the full Rust app, use:
+```bash
+cd /workspaces/Rust
+cargo run -- --config bitcoin-config.toml
+```
+
+To perform a payout, set your Bitcoin Core RPC credentials and the payout amount:
+```bash
+export BTC_RPC_URL="http://127.0.0.1:8332"
+export BTC_RPC_USER="rpcuser"
+export BTC_RPC_PASS="rpcpass"
+export PAYOUT_AMOUNT=0.001
+export DRY_RUN=true
+cd /workspaces/Rust
+sh run.sh
+```
+
+To execute an actual payout instead of a dry run, unset `DRY_RUN` or set it to `false`:
+```bash
+unset DRY_RUN
+sh run.sh
+```
+
+To confirm everything at once, run:
+```bash
+cd /workspaces/Rust
+cargo test
+```
+
+### Recommended environment
+- Install Python 3 if it is not already available.
+- Install Rust with `rustup` so `cargo` is available:
+  - https://www.rust-lang.org/tools/install
+- If `cargo` is not installed, `run.sh` will print an installation message.
+
+## Bitcoin payout configuration
+This repository includes a small Bitcoin payout configuration file for mining rewards.
+
+- `bitcoin-config.toml` stores the payout address.
+- `run_config.py` reads this configuration and prints the address using Python 3.
+- Do not store private keys or wallet secrets in this repository.
+
 Once you have a working Rust project, you can start writing your code in the main.rs file in the src directory. This is the entry point for your Rust program, and it is where you can define your program's functionality and logic.
 
 Here is an example of a simple Rust program that prints "Hello, world!" to the terminal:
